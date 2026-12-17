@@ -1,0 +1,23 @@
+# 설치된 라이브러리 (npm install로 다시 받을 수 있음)
+node_modules/
+
+# 빌드 결과물 (npm run build로 다시 만들 수 있음)
+dist/
+
+# 환경 변수 / 비밀 정보
+.env
+.env.*
+
+# 로그 파일
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# 운영체제가 만드는 파일
+.DS_Store
+Thumbs.db
+
+# Claude Code 개인 설정
+.claude/settings.local.json
