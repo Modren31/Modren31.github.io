@@ -5,9 +5,9 @@
 //   focus     잘릴 때 남길 위치 (CSS object-position, 예: '72% 45%' = 오른쪽 위 쪽 인물)
 
 export const COVER = {
-  img: null, // 비워 두면 #010101 단색. 새 이미지가 오면 '/images/01-desktop.jpg' 처럼 경로를 적으세요
-  alt: '눈 내리는 밤 숲에서 하늘로 손을 뻗은 인물 일러스트',
-  focus: '72% 45%',
+  img: '/images/01-desktop.webp', // null로 바꾸면 #010101 단색
+  alt: '회색 배경 앞에 겹쳐 선 흰 원과 검은 원',
+  focus: '50% 50%',
 };
 
 export const WORKS = [
