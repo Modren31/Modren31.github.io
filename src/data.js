@@ -19,7 +19,5 @@ export const WORKS = [
 ];
 
 export const ABOUT = {
-  title: ['WE MAKE', 'STILL THINGS', 'SPEAK.'],
-  text: '오프컷은 디자이너와 영상 감독이 함께 일하는 스튜디오입니다. 기획, 디자인, 촬영, 후반 작업을 외주 없이 직접 진행해 BI와 영상, 그래픽이 같은 톤으로 완성됩니다.',
   img: null,
 };
